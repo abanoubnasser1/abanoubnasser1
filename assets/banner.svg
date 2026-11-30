@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Abanoub Nasser — Brand Designer and Engineer">
+  <defs>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="0%" r="70%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="blurIn" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="18">
+        <animate attributeName="stdDeviation" values="18;0" dur="1.6s" begin="0.2s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+      </feGaussianBlur>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.05 0"/>
+    </filter>
+    <clipPath id="wordClip"><rect x="0" y="318" width="1200" height="44"/></clipPath>
+  </defs>
+
+  <style>
+    .name { font: 800 92px 'Syne', 'Arial Black', 'Helvetica Neue', Arial, sans-serif; letter-spacing: -2px; fill: #fafafa; }
+    .role { font: 600 15px 'Helvetica Neue', Arial, sans-serif; letter-spacing: 9px; fill: #6b6b73; }
+    .lead { font: 600 24px 'Syne', 'Helvetica Neue', Arial, sans-serif; fill: #a1a1aa; }
+    .word { font: 700 24px 'Syne', 'Helvetica Neue', Arial, sans-serif; fill: #fafafa; opacity: 0; }
+    .fade { opacity: 0; animation: fade 1.2s cubic-bezier(.22,1,.36,1) forwards; }
+    .d1 { animation-delay: .9s; } .d2 { animation-delay: 1.3s; }
+    .rise { opacity: 0; animation: rise 1.4s cubic-bezier(.22,1,.36,1) .2s forwards; }
+    .beam { animation: flicker 6s ease-in-out infinite; }
+    .b2 { animation-duration: 7.5s; animation-delay: -2s; }
+    .b3 { animation-duration: 5.2s; animation-delay: -4s; }
+    /* four words, 2s each, cycling */
+    .w { animation: cycle 8s cubic-bezier(.22,1,.36,1) infinite; }
+    .w2 { animation-delay: 2s; } .w3 { animation-delay: 4s; } .w4 { animation-delay: 6s; }
+    @keyframes cycle {
+      0%   { opacity: 0; transform: translateY(26px); }
+      6%   { opacity: 1; transform: translateY(0); }
+      22%  { opacity: 1; transform: translateY(0); }
+      28%  { opacity: 0; transform: translateY(-26px); }
+      100% { opacity: 0; transform: translateY(-26px); }
+    }
+    @keyframes fade { to { opacity: 1; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+    @keyframes flicker { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .fade, .rise { opacity: 1; animation: none; }
+      .beam { animation: none; }
+      .w { animation: none; } .w1 { opacity: 1; }
+    }
+  </style>
+
+  <rect width="1200" height="420" fill="#090909"/>
+  <rect width="1200" height="420" fill="url(#glow)"/>
+  <g filter="url(#soft)">
+    <polygon class="beam"    points="540,0 660,0 760,420 440,420" fill="url(#beam)"/>
+    <polygon class="beam b2" points="470,0 520,0 380,420 250,420" fill="url(#beam)" opacity=".7"/>
+    <polygon class="beam b3" points="680,0 730,0 950,420 820,420" fill="url(#beam)" opacity=".7"/>
+  </g>
+  <rect width="1200" height="420" filter="url(#grain)"/>
+
+  <g filter="url(#blurIn)" class="rise">
+    <text x="600" y="168" text-anchor="middle" class="name">ABANOUB</text>
+    <text x="600" y="250" text-anchor="middle" class="name">NASSER</text>
+  </g>
+
+  <text x="600" y="290" text-anchor="middle" class="role fade d1">BRAND DESIGNER × ENGINEER</text>
+
+  <!-- "I design ___" with a rotating word -->
+  <g class="fade d2">
+    <text x="590" y="348" text-anchor="end" class="lead">I design</text>
+    <g clip-path="url(#wordClip)">
+      <text x="604" y="348" class="word w w1">brand identities.</text>
+      <text x="604" y="348" class="word w w2">packaging.</text>
+      <text x="604" y="348" class="word w w3">websites.</text>
+      <text x="604" y="348" class="word w w4">and I build them.</text>
+    </g>
+  </g>
+</svg>

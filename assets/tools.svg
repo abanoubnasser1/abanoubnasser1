@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" role="img" aria-label="Tools: Figma, Illustrator, Photoshop, React, Next.js, TypeScript, Python, C++">
+  <defs>
+    <linearGradient id="edge" x1="0" x2="1">
+      <stop offset="0"    stop-color="#090909" stop-opacity="1"/>
+      <stop offset="0.12" stop-color="#090909" stop-opacity="0"/>
+      <stop offset="0.88" stop-color="#090909" stop-opacity="0"/>
+      <stop offset="1"    stop-color="#090909" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .t { font: 700 20px 'Syne', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 5px; fill: #fafafa; }
+    .dot { fill: #52525b; font-size: 10px; }
+    .track { animation: slide 22s linear infinite; }
+    @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-1200px); } }
+    @media (prefers-reduced-motion: reduce) { .track { animation: none; } }
+  </style>
+
+  <rect width="1200" height="72" rx="12" fill="#090909"/>
+  <g class="track">
+    <g id="row">
+      <text x="40" y="43" class="t" textLength="1160" lengthAdjust="spacing">FIGMA  <tspan class="dot">●</tspan>  ILLUSTRATOR  <tspan class="dot">●</tspan>  PHOTOSHOP  <tspan class="dot">●</tspan>  REACT  <tspan class="dot">●</tspan>  NEXT.JS  <tspan class="dot">●</tspan>  TYPESCRIPT  <tspan class="dot">●</tspan>  PYTHON  <tspan class="dot">●</tspan>  C++  <tspan class="dot">●</tspan></text>
+    </g>
+    <use href="#row" x="1200"/>
+  </g>
+  <rect width="1200" height="72" rx="12" fill="url(#edge)"/>
+</svg>

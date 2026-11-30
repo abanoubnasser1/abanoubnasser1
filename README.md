@@ -1,83 +1,105 @@
 <div align="center">
 
-# ABANOUB NASSER
+<a href="https://abanoubnasser.com">
+  <img src="assets/banner.svg" alt="Abanoub Nasser — Brand Designer × Engineer" width="100%" />
+</a>
 
-### Brand Designer
+<br />
 
-*Turn your business into a Memorable Brand.*
-
-</div>
-
-<br>
-
----
-
-## About
-
-I'm Abanoub Nasser, a Brand Designer.
-
-My work focuses on branding, packaging and digital experiences — every project is driven by thoughtful research, strong typography and clean visual systems that leave a lasting impression.
-
-Also a graduate of **Computer & Control Systems Engineering** (2024, Excellent With Honors) — I like keeping one foot in engineering while building brands.
-
----
-
-## Selected Work
-
-| Project | Category |
-|---|---|
-| [Al Sultan Omar — Premium Honey](https://abanoubnasser.com/work/AlSultanOmar-PremiumHoney) | Branding · Packaging |
-| [Q West — Cafe & Roastery](https://abanoubnasser.com/work/Q-West) | Branding · Coffee · Packaging |
-| [PAS — Architects](https://abanoubnasser.com/work/PAS-Architects) | Branding · Architecture |
-| [Corelink — Technologies](https://abanoubnasser.com/work/Corelink-technologies) | Branding · Tech · Digital |
-
-[See full portfolio →](https://abanoubnasser.com)
-
----
-
-## How I Work
-
-01&nbsp;&nbsp;**Brief & Discovery** — understanding your business, audience, and goals
-02&nbsp;&nbsp;**Concept Development** — a strong direction grounded in your brand's personality
-03&nbsp;&nbsp;**Refinement** — shaping the chosen direction until every detail feels right
-04&nbsp;&nbsp;**Delivery & Guidelines** — a complete brand system, ready to use everywhere
-
----
-
-## Skills & Tools
-
-Branding · Logo Design · Packaging · Visual Identity Systems · Typography
-
-Figma · Adobe Illustrator · Adobe Photoshop
-
-C · C++ · Python · Control Systems · JavaScript · TypeScript · React
-
----
-
-## Connect
-
-Portfolio — [abanoubnasser.com](https://abanoubnasser.com)
-Email — [contact@abanoubnasser.com](mailto:contact@abanoubnasser.com)
-Behance — [behance.net/abanoubnasser](https://www.behance.net/abanoubnasser)
-Instagram — [instagram.com/abanoubnasser_](https://instagram.com/abanoubnasser_)
-WhatsApp — [wa.me/201094172845](https://wa.me/201094172845)
-LinkedIn — [linkedin.com/in/abanoubnasser](https://www.linkedin.com/in/abanoubnasser/)
-X — [@AbanoubNasser_](https://twitter.com/AbanoubNasser_)
-
----
-
-<div align="center">
-
-<img height="165" src="https://readmestats.999857.xyz/api?username=abanoubnasser1&show_icons=true&hide_border=true&theme=default&bg_color=00000000&title_color=000000&text_color=333333&icon_color=555555" alt="GitHub Stats"/>
-<img height="165" src="https://readmestats.999857.xyz/api/top-langs/?username=abanoubnasser1&layout=compact&hide_border=true&theme=default&bg_color=00000000&title_color=000000&text_color=333333"/>
+<a href="https://abanoubnasser.com"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-abanoubnasser.com-fafafa?style=for-the-badge&labelColor=090909" /></a>
+<a href="https://www.linkedin.com/in/abanoubnasser/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-090909?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.behance.net/abanoubnasser"><img alt="Behance" src="https://img.shields.io/badge/Behance-090909?style=for-the-badge&logo=behance&logoColor=white" /></a>
+<a href="https://instagram.com/abanoubnasser_"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-090909?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://twitter.com/AbanoubNasser_"><img alt="X" src="https://img.shields.io/badge/X-090909?style=for-the-badge&logo=x&logoColor=white" /></a>
 
 </div>
 
----
+<br />
+
+### ✦ Hi, I'm Abanoub
+
+A **brand designer since 2019** and a **Computer & Control Systems engineer**.
+I design brand identities, packaging and websites, and I build the websites myself, so a brand looks the same on a shelf, a screen and a sign.
+
+- 💼 &nbsp;Open to **full-time brand / visual design roles** and **freelance projects**
+- 🌍 &nbsp;Based in Egypt, working with clients in Egypt and the Gulf
+- 📫 &nbsp;[contact@abanoubnasser.com](mailto:contact@abanoubnasser.com) · [WhatsApp](https://wa.me/201094172845)
+
+<br />
+
+<img src="assets/stats.svg" alt="7+ years designing · 400+ brands worked with · 100+ brand identities · Computer engineer" width="100%" />
+
+<br /><br />
+
+### ✦ Selected work
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://abanoubnasser.com/work/AlSultanOmar-PremiumHoney">
+        <img src="https://raw.githubusercontent.com/abanoubnasser1/portfolio/main/public/projects/honey.png" alt="Al Sultan Omar — Premium Honey" width="100%" />
+      </a>
+      <br /><b>Al Sultan Omar</b> · <sub>Branding · Packaging</sub>
+    </td>
+    <td width="50%">
+      <a href="https://abanoubnasser.com/work/Q-West">
+        <img src="https://raw.githubusercontent.com/abanoubnasser1/portfolio/main/public/projects/qwest.jpg" alt="Q West — Cafe & Roastery" width="100%" />
+      </a>
+      <br /><b>Q West</b> · <sub>Branding · Coffee · Packaging</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://abanoubnasser.com/work/PAS-Architects">
+        <img src="https://raw.githubusercontent.com/abanoubnasser1/portfolio/main/public/projects/pas.jpg" alt="PAS — Architects" width="100%" />
+      </a>
+      <br /><b>PAS Architects</b> · <sub>Branding · Architecture</sub>
+    </td>
+    <td width="50%">
+      <a href="https://abanoubnasser.com/work/Corelink-technologies">
+        <img src="https://raw.githubusercontent.com/abanoubnasser1/portfolio/main/public/projects/corelink.jpg" alt="Corelink — Technologies" width="100%" />
+      </a>
+      <br /><b>Corelink</b> · <sub>Branding · Tech · Digital</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><a href="https://abanoubnasser.com/#work"><b>See all case studies →</b></a></p>
+
+<br />
+
+### ✦ What I do
+
+| | |
+| :-- | :-- |
+| **Brand identity** | Logo systems, color, typography, guidelines |
+| **Packaging** | Labels, boxes and print-ready production files |
+| **Websites** | Designed in Figma, built with Next.js, React and TypeScript |
+| **Engineering** | C, C++, Python, control systems |
+
+<img src="assets/tools.svg" alt="Figma · Illustrator · Photoshop · React · Next.js · TypeScript · Python · C++" width="100%" />
+
+<br /><br />
+
+### ✦ How I work
+
+```text
+01  Brief & Discovery      understanding the business, audience and goals
+02  Concept Development    one strong direction, grounded in the brand's personality
+03  Refinement             shaping it together until every detail feels right
+04  Delivery & Guidelines  a complete brand system, ready to use everywhere
+```
+
+<br />
+
+### ✦ On GitHub
+
+📌 **[portfolio](https://github.com/abanoubnasser1/portfolio)**: the source of [abanoubnasser.com](https://abanoubnasser.com), designed and coded by me (Next.js 16, Tailwind 4, GSAP, Framer Motion)
+
+<br />
 
 <div align="center">
-
-*Designed & built by Abanoub Nasser*
-© 2026 Abanoub Nasser. All rights reserved.
-
+  <a href="https://abanoubnasser.com/quote"><img alt="Start a project" src="https://img.shields.io/badge/START_A_PROJECT-→-090909?style=for-the-badge&labelColor=fafafa" /></a>
+  <br /><br />
+  <sub>© Abanoub Nasser · Designed & built by me</sub>
 </div>
