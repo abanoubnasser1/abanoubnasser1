@@ -27,7 +27,7 @@ I design brand identities, packaging and websites, and I build the websites myse
 
 <br />
 
-<img src="assets/stats.svg" alt="7+ years designing · 400+ brands worked with · 100+ brand identities · Computer engineer" width="100%" />
+<img src="assets/stats.svg" alt="7+ years designing · 200+ brands worked with · 50+ brand identities · Computer engineer" width="100%" />
 
 <br /><br />
 
