@@ -15,14 +15,14 @@ I'm a Computer and Control Systems engineer from Mansoura University (class of 2
 
 ### [HarmWare](https://github.com/HarmWare): vehicle platooning on embedded Linux
 
-Graduation project by a team of seven, sponsored by Valeo. Trucks drive as a platoon in the CARLA simulator, while embedded Linux boards run the communication and control for each one. My part:
+Graduation project by a team of seven, sponsored by Valeo. Trucks drive as a platoon in the CARLA simulator, while embedded Linux boards run the communication and control for each one. We shared the work across the team, and I took part in:
 
-- Led the [infotainment app](https://github.com/HarmWare/QT-Platoon-Infotainment-) that runs inside the vehicle, directing the teammates who built it with me
-- Owned the first PID controller, which the project started with
-- Contributed to the [MPC](https://github.com/HarmWare/Platoon-simulation/tree/HEAD/TargetCode/MPC) (model predictive control) that came after it
+- **Infotainment:** led the [app](https://github.com/HarmWare/QT-Platoon-Infotainment-) that runs inside the vehicle, working with the teammates who built it with me
+- **Control:** responsible for the first PID controller the project started with, then contributed to the [MPC](https://github.com/HarmWare/Platoon-simulation/tree/HEAD/TargetCode/MPC) (model predictive control) that came after it
+- **R&D and testing:** research and testing along with the rest of the team
 
 ```mermaid
-flowchart LR
+flowchart TD
     sim[CARLA simulator] <-->|MQTT| proxy[C++ proxy]
     proxy <-->|MQTT| ecu[Embedded Linux targets]
     ecu -->|MQTT| ivi[Qt infotainment app]
